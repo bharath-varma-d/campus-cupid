@@ -168,7 +168,7 @@ int isValidGender(const char *g) {
             strcasecmp_port(g, "Other") == 0);
 }
 
-/* ================= LOGO & ANIMATION =================+++ */
+/* +++================= LOGO & ANIMATION =================+++ */
 void printLogo(void) {
     /* --- Heartbeat animation: 3 beats --- */
     for (int b = 0; b < 3; b++) {
